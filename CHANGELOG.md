@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.2](https://github.com/sunsided/planning-heuristics/compare/v0.2.1...v0.2.2) - 2026-12-12
+
+### Dependencies
+
+- Bump cost-partition to 0.3 and width-search to 0.4 ([#23](https://github.com/sunsided/planning-heuristics/pull/23))
+
 ## [0.2.1](https://github.com/sunsided/planning-heuristics/compare/v0.2.0...v0.2.1) - 2026-11-22
 
 ### Changed
