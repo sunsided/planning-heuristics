@@ -465,7 +465,7 @@ distances: not admissible, growing with the path, never a dead end.
 - Feature `merge-and-shrink`: `GoalDistance for MergeAndShrinkHeuristic`. Build with
   `prune: false` for arbitrary states.
 - Feature `cost-partition`: the same for `CostPartitionedHeuristic` and `MaxOverOrders`.
-- Both are crates.io dependencies (merge-and-shrink 0.3, cost-partition 0.2).
+- Both are crates.io dependencies (merge-and-shrink 0.3, cost-partition 0.3).
 
 All adapters are dashed edges in `plan/architecture.md`: never required dependencies.
 
