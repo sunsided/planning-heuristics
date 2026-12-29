@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.3](https://github.com/sunsided/planning-heuristics/compare/v0.2.2...v0.2.3) - 2026-12-29
+
+### Changed
+
+- Point the homepage to planningandsearch.rs ([#30](https://github.com/sunsided/planning-heuristics/pull/30))
+- Update microlp requirement from 0.8.0 to 0.9.0 in the cargo-major group across 1 directory ([#27](https://github.com/sunsided/planning-heuristics/pull/27))
+
 ## [0.2.2](https://github.com/sunsided/planning-heuristics/compare/v0.2.1...v0.2.2) - 2026-12-12
 
 ### Dependencies
